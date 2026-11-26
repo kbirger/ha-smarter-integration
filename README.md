@@ -1,5 +1,17 @@
 # Smarter Kettle and Coffee integration
 
+# Archived
+
+Smarter have broken their devices and first party as well as third party control. It has been quite some time, and a lot of really poor and deceptive communication to them, which should remind everyone about what happens when you buy IoT devices without proper local control. That is, you are at the mercy of the vendor to continue to support your hardware.
+
+Sadly, there is no path forward for this project. The only way to regain remote control over your kettle is to hack the hardware and replace the PCB with an ESP32 chip. Several folks have done this and documented on Home Assistant forums. 
+
+Thank you for your support and interest in this project.
+
+
+
+
+
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
 [![License][license-shield]](LICENSE)
